@@ -1,5 +1,14 @@
 Rails.application.routes.draw do
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
+  resources :products # This is a shortcut for the following routes:
+  # get "/products", to: "products#index"
+  # get "/products/new", to: "products#new"
+  # get "/products/:id", to: "products#show"
+  # get "/products/:id/edit", to: "products#edit"
+  # post "/products", to: "products#create"
+  # put "/products/:id", to: "products#update"
+  # patch "/products/:id", to: "products#update"
+  # delete "/products/:id", to: "products#destroy"
 
   # Reveal health status on /up that returns 200 if the app boots with no exceptions, otherwise 500.
   # Can be used by load balancers and uptime monitors to verify that the app is live.
