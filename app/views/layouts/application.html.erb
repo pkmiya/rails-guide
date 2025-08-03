@@ -23,6 +23,10 @@
   </head>
 
   <body>
+    <nav>
+      <%= link_to "Home", products_path %>
+      <%= button_to "Sign out", session_path, method: :delete if authenticated? %>
+    </nav>
     <%= yield %>
   </body>
 </html>
