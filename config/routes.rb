@@ -1,6 +1,8 @@
 Rails.application.routes.draw do
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
-  resources :products # This is a shortcut for the following routes:
+
+  # This is a shortcut for the following routes:
+  resources :products
   # get "/products", to: "products#index"
   # get "/products/new", to: "products#new"
   # get "/products/:id", to: "products#show"

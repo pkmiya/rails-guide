@@ -1,0 +1,5 @@
+<h1>Edit product</h1>
+
+<%= render "form", product: @product %>
+<%= link_to "Cancel", @product %>
+<%= link_to "Delete", @product, data: { turbo_method: :delete, turbo_confirm: "Are you sure?" } %>
